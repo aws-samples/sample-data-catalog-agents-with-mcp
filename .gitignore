@@ -1,6 +1,58 @@
-__pycache__
-dbx-demo-strands.code-workspace
-mcp/glue-catalog-server/build/
-mcp/glue-catalog-server/node_modules/
-mcp/unity-catalog-server/build/
-mcp/unity-catalog-server/node_modules/
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+.terraform/
+.terraform.lock.hcl
+tfplan
+
+# Environment files
+.env
+.bedrock_agentcore.yaml
+agentcore-config.json
+
+# AgentCore toolkit auto-generated files
+Dockerfile
+.dockerignore
+
+# Internal documentation (for reference only, not for open source)
+AGENTCORE_DEPLOYMENT_FIX.md
+CLEANUP_SUMMARY.md
+SECURE_DEPLOYMENT.md
+
+# CDK infrastructure (from another feature branch)
+infrastructure-v2/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+venv/
+
+# Node.js
+node_modules/
+build/
+dist/
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Unity Catalog local installation
+unitycatalog/
+
+# Temporary debugging files
+eni-details.json
+
+# OS
+.DS_Store
+Thumbs.db

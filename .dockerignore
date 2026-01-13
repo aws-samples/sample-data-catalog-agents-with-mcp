@@ -1,0 +1,95 @@
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Python cache
+__pycache__/
+__pycache__*
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+.env
+venv/
+env/
+ENV/
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage*
+htmlcov/
+.tox/
+*.cover
+.hypothesis/
+.mypy_cache/
+.ruff_cache/
+
+# Development
+*.log
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Version control
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# Project specific
+tests/
+
+# Bedrock AgentCore specific - keep config but exclude runtime files
+.bedrock_agentcore.yaml
+
+# Keep wheelhouse for offline installations
+# wheelhouse/
+
+# ===== OPTIMIZATIONS TO REDUCE BUILD TIME =====
+
+# Deployment infrastructure (Terraform only - docker/scripts needed by Streamlit)
+deploy/terraform/
+deploy/scripts/
+deploy/fis/
+
+# CDK infrastructure from another branch
+infrastructure-v2/
+
+# Local Unity Catalog installation (can be very large)
+unitycatalog/
+
+# Development/documentation files
+memory-bank/
+architecture*.md
+implementation_details.md
+technical_data_flow.md
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+SECURITY.md
+
+# Setup scripts (only for deployment, not runtime)
+setup/
+
+# Test files (not needed in production containers)
+test_*.py
